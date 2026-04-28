@@ -1,0 +1,18 @@
+{
+  "mode": "yolo",
+  "granularity": "coarse",
+  "parallelization": true,
+  "commit_docs": true,
+  "model_profile": "inherit",
+  "workflow": {
+    "research": true,
+    "plan_check": true,
+    "verifier": true,
+    "nyquist_validation": false,
+    "auto_advance": false
+  },
+  "planning": {
+    "project_name": "Reversa",
+    "project_description": "Production-grade internal microservices gateway in Rust with RAG-powered log analysis"
+  }
+}
