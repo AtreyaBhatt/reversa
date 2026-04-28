@@ -26,7 +26,11 @@
   3. User can observe X-Request-ID header in both request and response
   4. User experiences low-latency proxying via connection pooling
 
-**Plans:** TBD
+**Plans:** 4 plans
+- [ ] 01-PLAN-01.md — Config and HTTP client
+- [ ] 01-PLAN-02.md — Proxy handler and request ID
+- [ ] 01-PLAN-03.md — Integration tests
+- [ ] 01-PLAN-04.md — Verification
 
 ---
 
@@ -45,7 +49,10 @@
   4. User requests are distributed across multiple registered upstreams in rotation
   5. User requests fail gracefully when all upstreams are unhealthy
 
-**Plans:** TBD
+**Plans:** 3 plans
+- [ ] 02-PLAN-01.md — Rate limiting config and implementation
+- [ ] 02-PLAN-02.md — Load balancer and proxy integration
+- [ ] 02-PLAN-03.md — Verification tests
 
 ---
 
@@ -126,8 +133,8 @@
 
 | Phase | Plans Complete | Status | Completed |
 |-------|---------------|--------|-----------|
-| 1. Gateway Core | 0/4 | Not started | - |
-| 2. Rate Limiting & Load Balancing | 0/5 | Not started | - |
+| 1. Gateway Core | 0/4 | Planned | - |
+| 2. Rate Limiting & Load Balancing | 0/3 | Planned | - |
 | 3. Structured Logging & Storage | 0/4 | Not started | - |
 | 4. Metrics Endpoint | 0/3 | Not started | - |
 | 5. RAG Log Analysis | 0/4 | Not started | - |
