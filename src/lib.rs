@@ -7,6 +7,8 @@ pub mod load_balancer;
 pub mod log;
 pub mod storage;
 pub mod tracing;
+pub mod metrics;
+pub mod api;
 
 pub use client::UpstreamClient;
 pub use config::{Config, UpstreamService};
@@ -16,3 +18,5 @@ pub use load_balancer::LoadBalancer;
 pub use log::LogEntry;
 pub use storage::SqliteStorage;
 pub use tracing::{init_tracing, log_request};
+pub use metrics::{MetricsAggregator, ComputedMetrics};
+pub use api::{ApiState, create_api_router};
