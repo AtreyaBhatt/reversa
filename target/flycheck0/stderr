@@ -1,0 +1,59 @@
+   0.065179298s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint: stale: changed "/home/atreya/projects/reversa/src/lib.rs"
+   0.065191212s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:           (vs) "/home/atreya/projects/reversa/target/debug/.fingerprint/reversa-ccf863f9e644f05c/dep-lib-reversa"
+   0.065194068s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1777360224, nanos: 736711289 } < FileTime { seconds: 1777360538, nanos: 196741200 }
+   0.065265620s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint: fingerprint dirty for reversa v0.1.0 (/home/atreya/projects/reversa)/Check { test: false }/TargetInner { name_inferred: true, ..: lib_target("reversa", ["lib"], "/home/atreya/projects/reversa/src/lib.rs", Edition2021) }
+   0.065273215s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/home/atreya/projects/reversa/target/debug/.fingerprint/reversa-ccf863f9e644f05c/dep-lib-reversa", reference_mtime: FileTime { seconds: 1777360224, nanos: 736711289 }, stale: "/home/atreya/projects/reversa/src/lib.rs", stale_mtime: FileTime { seconds: 1777360538, nanos: 196741200 } }))
+   0.069359204s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint: stale: changed "/home/atreya/projects/reversa/src/lib.rs"
+   0.069364880s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:           (vs) "/home/atreya/projects/reversa/target/debug/.fingerprint/reversa-5654c87604129db8/dep-test-lib-reversa"
+   0.069367275s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:                FileTime { seconds: 1777360224, nanos: 738711288 } < FileTime { seconds: 1777360538, nanos: 196741200 }
+   0.069382489s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint: fingerprint dirty for reversa v0.1.0 (/home/atreya/projects/reversa)/Check { test: true }/TargetInner { name_inferred: true, ..: lib_target("reversa", ["lib"], "/home/atreya/projects/reversa/src/lib.rs", Edition2021) }
+   0.069388195s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleItem(ChangedFile { reference: "/home/atreya/projects/reversa/target/debug/.fingerprint/reversa-5654c87604129db8/dep-test-lib-reversa", reference_mtime: FileTime { seconds: 1777360224, nanos: 738711288 }, stale: "/home/atreya/projects/reversa/src/lib.rs", stale_mtime: FileTime { seconds: 1777360538, nanos: 196741200 } }))
+   0.069801528s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint: fingerprint dirty for reversa v0.1.0 (/home/atreya/projects/reversa)/Check { test: false }/TargetInner { name: "reversa", doc: true, ..: with_path("/home/atreya/projects/reversa/src/main.rs", Edition2021) }
+   0.069808116s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { unit: UnitIndex(99) })
+   0.070140450s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint: fingerprint dirty for reversa v0.1.0 (/home/atreya/projects/reversa)/Check { test: true }/TargetInner { name: "reversa", doc: true, ..: with_path("/home/atreya/projects/reversa/src/main.rs", Edition2021) }
+   0.070145222s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="reversa"}: cargo::core::compiler::fingerprint:     dirty: FsStatusOutdated(StaleDepFingerprint { unit: UnitIndex(99) })
+   0.070472770s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="test_rate_limit"}: cargo::core::compiler::fingerprint: fingerprint error for reversa v0.1.0 (/home/atreya/projects/reversa)/Check { test: true }/TargetInner { kind: "test", name: "test_rate_limit", benched: false, ..: with_path("/home/atreya/projects/reversa/tests/test_rate_limit.rs", Edition2021) }
+   0.070478017s  INFO prepare_target{force=false package_id=reversa v0.1.0 (/home/atreya/projects/reversa) target="test_rate_limit"}: cargo::core::compiler::fingerprint:     err: failed to read `/home/atreya/projects/reversa/target/debug/.fingerprint/reversa-dba987e8344a27cb/test-integration-test-test_rate_limit`
+
+Caused by:
+    No such file or directory (os error 2)
+
+Stack backtrace:
+   0: cargo_util::paths::read_bytes
+   1: cargo_util::paths::read
+   2: cargo::core::compiler::fingerprint::_compare_old_fingerprint
+   3: cargo::core::compiler::fingerprint::prepare_target
+   4: cargo::core::compiler::compile
+   5: <cargo::core::compiler::build_runner::BuildRunner>::compile
+   6: cargo::ops::cargo_compile::compile_ws
+   7: cargo::ops::cargo_compile::compile_with_exec
+   8: cargo::ops::cargo_compile::compile
+   9: cargo::commands::check::exec
+  10: <cargo::cli::Exec>::exec
+  11: cargo::main
+  12: std::sys::backtrace::__rust_begin_short_backtrace::<fn(), ()>
+  13: std::rt::lang_start::<()>::{closure#0}
+  14: core::ops::function::impls::<impl core::ops::function::FnOnce<A> for &F>::call_once
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/core/src/ops/function.rs:287:21
+  15: std::panicking::catch_unwind::do_call
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/panicking.rs:581:40
+  16: std::panicking::catch_unwind
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/panicking.rs:544:19
+  17: std::panic::catch_unwind
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/panic.rs:359:14
+  18: std::rt::lang_start_internal::{{closure}}
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/rt.rs:175:24
+  19: std::panicking::catch_unwind::do_call
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/panicking.rs:581:40
+  20: std::panicking::catch_unwind
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/panicking.rs:544:19
+  21: std::panic::catch_unwind
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/panic.rs:359:14
+  22: std::rt::lang_start_internal
+             at /rustc/4a4ef493e3a1488c6e321570238084b38948f6db/library/std/src/rt.rs:171:5
+  23: main
+  24: <unknown>
+  25: __libc_start_main
+  26: <unknown>
+    Checking reversa v0.1.0 (/home/atreya/projects/reversa)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 0.35s

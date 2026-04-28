@@ -2,12 +2,22 @@
 name = "api"
 base_url = "http://localhost:3001"
 prefix = "/api"
+[services.rate_limits]
+requests_per_second = 100
+burst = 200
 
 [[services]]
 name = "auth"
 base_url = "http://localhost:3002"
 prefix = "/auth"
+[services.rate_limits]
+requests_per_second = 50
+burst = 100
 
 [server]
 host = "0.0.0.0"
 port = 8080
+
+[rate_limit.defaults]
+requests_per_second = 100
+burst = 200
