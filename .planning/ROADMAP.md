@@ -70,7 +70,11 @@
   3. User logs survive gateway restart (SQLite persistence)
   4. User can swap SQLite for Postgres later without code changes (storage trait)
 
-**Plans:** TBD
+**Plans:** 4 plans
+- [ ] 03-PLAN-01.md — Log types and storage trait
+- [ ] 03-PLAN-02.md — Async log sink integration
+- [ ] 03-PLAN-03.md — JSON tracing
+- [ ] 03-PLAN-04.md — Verification tests
 
 ---
 
@@ -135,7 +139,7 @@
 |-------|---------------|--------|-----------|
 | 1. Gateway Core | 0/4 | Planned | - |
 | 2. Rate Limiting & Load Balancing | 0/3 | Planned | - |
-| 3. Structured Logging & Storage | 0/4 | Not started | - |
+| 3. Structured Logging & Storage | 0/4 | Planned | - |
 | 4. Metrics Endpoint | 0/3 | Not started | - |
 | 5. RAG Log Analysis | 0/4 | Not started | - |
 | 6. Dashboard | 0/4 | Not started | - |
