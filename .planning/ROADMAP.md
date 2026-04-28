@@ -133,7 +133,11 @@
   3. User can type natural language questions and receive AI-powered answers
   4. User interface is responsive and built with React + Vite + TypeScript + Tailwind
 
-**Plans:** TBD
+**Plans:** 4 plans
+- [ ] 06-01-PLAN.md — Vue.js scaffold with Vite, TypeScript, Tailwind
+- [ ] 06-02-PLAN.md — MetricsPanel with Chart.js visualization
+- [ ] 06-03-PLAN.md — LogTable with pagination and filters
+- [ ] 06-04-PLAN.md — RagChat with streaming responses
 
 **UI hint:** yes
 
@@ -148,7 +152,7 @@
 | 3. Structured Logging & Storage | 0/4 | Planned | - |
 | 4. Metrics Endpoint | 3/3 | Planned | - |
 | 5. RAG Log Analysis | 3/3 | Planned | - |
-| 6. Dashboard | 0/4 | Not started | - |
+| 6. Dashboard | 0/4 | Planned | - |
 
 ---
 
