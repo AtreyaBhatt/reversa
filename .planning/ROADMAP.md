@@ -91,7 +91,10 @@
   2. User can GET /api/logs and receive paginated log entries with filters
   3. User can GET /api/health and receive health status
 
-**Plans:** TBD
+**Plans:** 3 plans
+- [ ] 04-PLAN-01.md — Metrics aggregator and storage queries
+- [ ] 04-PLAN-02.md — REST API endpoints
+- [ ] 04-PLAN-03.md — Verification tests
 
 ---
 
@@ -140,7 +143,7 @@
 | 1. Gateway Core | 0/4 | Planned | - |
 | 2. Rate Limiting & Load Balancing | 0/3 | Planned | - |
 | 3. Structured Logging & Storage | 0/4 | Planned | - |
-| 4. Metrics Endpoint | 0/3 | Not started | - |
+| 4. Metrics Endpoint | 3/3 | Planned | - |
 | 5. RAG Log Analysis | 0/4 | Not started | - |
 | 6. Dashboard | 0/4 | Not started | - |
 
