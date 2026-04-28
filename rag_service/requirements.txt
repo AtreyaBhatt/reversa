@@ -1,0 +1,11 @@
+langchain
+langchain-community
+langchain-openai
+pymilvus
+openai
+python-dotenv
+tiktoken
+fastapi
+uvicorn
+sse-starlette
+python-multipart
