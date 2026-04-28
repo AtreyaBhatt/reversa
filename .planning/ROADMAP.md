@@ -112,7 +112,10 @@
   3. User can see relevant log excerpts included with LLM answers
   4. User experiences streaming responses from the LLM
 
-**Plans:** TBD
+**Plans:** 3 plans
+- [ ] 05-PLAN-01.md — RAG service infrastructure
+- [ ] 05-PLAN-02.md — RAG ingest pipeline
+- [ ] 05-PLAN-03.md — RAG query endpoint
 
 ---
 
@@ -144,7 +147,7 @@
 | 2. Rate Limiting & Load Balancing | 0/3 | Planned | - |
 | 3. Structured Logging & Storage | 0/4 | Planned | - |
 | 4. Metrics Endpoint | 3/3 | Planned | - |
-| 5. RAG Log Analysis | 0/4 | Not started | - |
+| 5. RAG Log Analysis | 3/3 | Planned | - |
 | 6. Dashboard | 0/4 | Not started | - |
 
 ---
